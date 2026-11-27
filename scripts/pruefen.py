@@ -197,6 +197,8 @@ def pruefen(ordner_liste: list[Path]) -> bool:
         ordner_liste = sorted({p.parent for p in (ROOT / "kinder").rglob("aufgaben.md")})
     for ordner in ordner_liste:
         ordner_pruefen(ordner.resolve(), b)
+    for datei in sorted((ROOT / "bausteine" / "texte").glob("*.md")):
+        texte_pruefen(datei, b)
     repository_pruefen(b)
     for h in b.hinweise:
         print(f"  ok   {h}")

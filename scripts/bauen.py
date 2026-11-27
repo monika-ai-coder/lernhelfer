@@ -79,7 +79,9 @@ def main() -> int:
 
     teile = ordner.relative_to(ROOT).parts
     kind = teile[1] if len(teile) > 1 and teile[0] == "kinder" else "allgemein"
-    ziel_ordner = ROOT / "ausgabe" / kind / ordner.name
+    # kinder/kind-a/arbeiten/deutsch-lk2/lernplan -> deutsch-lk2-lernplan
+    name = "-".join(teile[3:]) if kind != "allgemein" and len(teile) > 3 else ordner.name
+    ziel_ordner = ROOT / "ausgabe" / kind / name
     ziel_ordner.mkdir(parents=True, exist_ok=True)
 
     soffice = None if args.nur_word else finde_soffice()
@@ -88,7 +90,7 @@ def main() -> int:
 
     print("Bauen …")
     for teil in TEILE:
-        docx = ziel_ordner / f"{kind}_{ordner.name}_{teil}.docx"
+        docx = ziel_ordner / f"{kind}_{name}_{teil}.docx"
         word_bauen(ordner / f"{teil}.md", docx)
         print(f"  {docx.relative_to(ROOT)}")
         if soffice:
