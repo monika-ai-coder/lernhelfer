@@ -4,7 +4,7 @@
 Anpassungen für Grundschulblätter:
 - A4, Ränder 2 cm (links 2,5 cm zum Lochen)
 - Schrift Arial 14 pt, Überschriften schwarz (druckfreundlich), Sprache Deutsch
-- Tabellen mit Gitterlinien
+- Tabellen mit Gitterlinien, Listen und Tabellenzeilen mit Platz zum Schreiben
 - eigene Absatzformate: Schreiblinie, Diktat, Kasten
 
 Nur nötig, wenn die Vorlage neu erstellt oder geändert werden soll:
@@ -113,6 +113,11 @@ def styles_anpassen(s: str) -> str:
     # Tabellen mit Rahmen
     s = ersetze(s, '<w:tblInd w:w="0" w:type="dxa" />\n      <w:tblCellMar>',
                 TABELLENRAHMEN + "\n      <w:tblCellMar>")
+    # Listen und Tabellen: mehr Platz zum Hineinschreiben
+    s = ersetze(s, '<w:spacing w:before="36" w:after="36" />',
+                '<w:spacing w:before="60" w:after="60" w:line="360" w:lineRule="auto" />')
+    s = ersetze(s, '<w:top w:w="0" w:type="dxa" />', '<w:top w:w="85" w:type="dxa" />')
+    s = ersetze(s, '<w:bottom w:w="0" w:type="dxa" />', '<w:bottom w:w="85" w:type="dxa" />')
     s = ersetze(s, "</w:styles>", EIGENE_FORMATE + "</w:styles>")
     return s
 
