@@ -31,3 +31,5 @@ Halte dich an alle Regeln in CLAUDE.md. Ablauf:
    Fehler beheben (z. B. Wortzahl anpassen), bis die Prüfung besteht.
 8. **Profil:** die neue Arbeit in der Ergebnistabelle von `profil.md` mit „offen“ eintragen.
 9. Committen (eine Nachricht auf Deutsch) und kurz berichten: Aufbau, Annahmen, gebaute Dateien.
+10. **Lernplan anbieten:** Die Familie lernt etwa 4 Tage vor der Arbeit jeden Tag ein bisschen.
+    Den Lernplan mit `/lernplan` vorschlagen (siehe CLAUDE.md, „So lernen wir“).

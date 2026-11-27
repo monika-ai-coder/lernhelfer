@@ -27,6 +27,24 @@ Markdown ist die Quelle. Daraus baut `scripts/bauen.py` druckfertige Word- und P
 7. **Vor jedem Bauen prüfen:** Lösung zu jeder Aufgabe vorhanden, Wortzahl der Diktate,
    keine Klarnamen. `scripts/bauen.py` ruft die Prüfung automatisch auf und bricht bei Fehlern ab.
 
+## So lernen wir (Lernplan vor jeder Arbeit)
+
+Diese Lernweise gilt für alle Arbeiten, solange die Eltern nichts anderes sagen:
+
+- **Start etwa 4 Tage vor der Arbeit**, jeden Tag ein bisschen (eine Lerneinheit pro Tag).
+- **Jeder Lerntag geht alle Aufgabenarten durch**, die noch geübt werden müssen,
+  dazu ein Abschreib- oder Diktattext mit der Wortzahl der Lernkontrolle.
+- **Mehrere Aufgaben je Aufgabenart.** Wo das Kind Schwierigkeiten hat, gibt es pro Tag
+  mehrere Aufgaben dieser Art, jeweils mit neuen Wörtern und Sätzen (nicht dieselbe Aufgabe nochmal).
+- **Was sicher klappt, wird weggelassen** (höchstens einmal am ersten Tag zur Kontrolle).
+- **Am Ende wiederholen:** Am letzten Tag oder zwischendurch werden Aufgaben aus den ersten
+  Tagen erneut verwendet, vor allem die, bei denen Fehler waren.
+- Die Lösungen stehen getrennt, die Eltern korrigieren direkt nach jeder Lerneinheit.
+- Ablage: `kinder/<kind>/arbeiten/<fach>-lk<n>/lernplan/` mit `uebersicht.md`
+  (Aufgabenarten je Tag, Notizen zu Fehlern), `aufgaben.md` (Lerntage als `# Lerntag <n> · <Datum>`,
+  Aufgaben durchnummeriert) und `loesungen.md`. Befehl: `/lernplan`.
+- Vorbild: `kinder/kind-a/arbeiten/deutsch-lk2/lernplan/`.
+
 ## Ablauf einer neuen Arbeit (`/neue-arbeit`)
 
 1. **Elternnachricht einlesen:** Text in `kinder/<kind>/arbeiten/<fach>-lk<n>/elternnachricht.md`
@@ -38,7 +56,8 @@ Markdown ist die Quelle. Daraus baut `scripts/bauen.py` druckfertige Word- und P
 4. **Lösungen getrennt:** `loesungen.md` mit Lösungen, Bewertung, Vorlese- und Diktattexten
    und Notenschlüssel als Richtwert.
 5. **Prüfen und bauen:** `python3 scripts/bauen.py kinder/<kind>/arbeiten/<ordner>`.
-6. **Übungen** zu einzelnen Themen nach Bedarf (`/uebungen`).
+6. **Lernplan** für die letzten 4 Tage vor der Arbeit (`/lernplan`), Übungen zu einzelnen
+   Themen nach Bedarf (`/uebungen`).
 7. **Auswertung** nach der Arbeit (`/auswertung`): `ergebnis.md` schreiben,
    Ergebnis und Fehlerschwerpunkte ins Profil übernehmen.
 
@@ -52,6 +71,7 @@ kinder/<kind>/arbeiten/<fach>-lk<n>/            eine Lernkontrolle, z. B. deutsc
     aufgaben.md                                 Kinderseiten (wird gedruckt)
     loesungen.md                                Lösungen, Vorlese- und Diktattexte
     ergebnis.md                                 Punkte, Note, Fehlerschwerpunkte
+    lernplan/                                   uebersicht.md, aufgaben.md, loesungen.md (4 Lerntage)
 kinder/<kind>/uebungen/<JJJJ-MM-TT>-<thema>/    Übungsblatt: aufgaben.md + loesungen.md
 lehrwerke/<lehrwerk>/                           lernkontrollen-uebersicht.md, seiten-und-themen.md
 bausteine/aufgabentypen.md                      Aufgabenformate mit Beispiel und Bewertung

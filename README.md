@@ -41,6 +41,7 @@ Namen eintragen. Die Datei bleibt lokal (steht in `.gitignore`).
 | Befehl | was passiert |
 |---|---|
 | `/neue-arbeit` | Elternnachricht und Themen einlesen, `aufbau.md` anlegen, Probearbeit und Lösungen erzeugen, bauen |
+| `/lernplan` | Lernplan für die 4 Tage vor der Arbeit: jeden Tag alle schwierigen Aufgabenarten, mehrere Aufgaben je Art, mit Lösungen |
 | `/uebungen` | Thema und Heftseiten angeben, Übungsblatt mit Lösungen erzeugen |
 | `/auswertung` | Ergebnis und Fehlerschwerpunkte erfassen und ins Profil übernehmen |
 
@@ -48,7 +49,7 @@ Namen eintragen. Die Datei bleibt lokal (steht in `.gitignore`).
 
 ```
 CLAUDE.md                 Regeln und Ablauf
-.claude/commands/         /neue-arbeit, /uebungen, /auswertung
+.claude/commands/         /neue-arbeit, /lernplan, /uebungen, /auswertung
 kinder/kind-a/            profil.md, arbeiten/, uebungen/
 lehrwerke/                Lernkontrollen-Übersicht, eigene Seitennotizen
 bausteine/                Aufgabentypen, Lernwörter, Texte

@@ -113,6 +113,19 @@ Inhalt: [Deutsch](#deutsch) · Mathe folgt später.
 - **Bewertung:** 1 Punkt je Frage oder Aussage.
 - **Hinweis:** Balken mit ■ oder einer Tabelle darstellen, keine Bilder aus dem Heft.
 
+## Varianten für mehrere Aufgaben je Art
+
+Damit an jedem Lerntag mehrere, aber verschiedene Aufgaben zu einer Art drankommen.
+Beispiele mit Nummern aus `kinder/kind-a/arbeiten/deutsch-lk2/lernplan/aufgaben.md`.
+
+| Aufgabenart | Varianten | Beispiele |
+|---|---|---|
+| Verlängern | Tabelle Nomen → Mehrzahl, Adjektiv → „noch …er“; Verben → wir-Form; Einzelsätze mit Verlängerungswort; Lückentext zu einem Thema (Bauernhof, Burg, Backen, Wald); Adjektiv ergänzen und in passenden Satz setzen | 1, 2, 3, 14, 15, 16, 29, 30, 32 |
+| Wortbausteine vor Verben | ein Verb mit mehreren Bausteinen in Sätzen (geben, fahren, stellen, lesen, bauen, kommen, spielen, decken, rufen); getrennte Bausteine im Satz (*mach … zu*); Erklärung → Verb finden; richtiges Verb auswählen | 4, 5, 13, 24–28, 33–35 |
+| Adjektive vergleichen | Werte vergleichen (Größe, Preis, Gewicht, Temperatur, Tempo) mit *als/wie*; Vergleichsstufen-Tabelle; *viel/groß* im Text; *gut/besser/am besten* mit Smiley-Tabelle | 8, 9, 18–21, 23, 36, 37 |
+| Grafiken und Tabellen lesen | Säulendiagramm (eine Gruppe), Diagramm mit zwei Gruppen (Mädchen/Jungen), Tabelle mit Alter und Größe; Fragen: ablesen, meiste/wenigste, addieren, Unterschied, richtig/falsch, *als/wie* | 10, 11, 22, 38 |
+| Abschreiben | je Lerntag ein neuer Text mit 37 Wörtern, Sammlung in `bausteine/texte/` | 12, 17, 31 |
+
 # Mathe
 
 Folgt, sobald ein Mathe-Lehrwerk angelegt ist.
