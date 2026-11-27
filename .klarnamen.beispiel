@@ -1,0 +1,6 @@
+# Kopiere diese Datei nach .klarnamen und trage echte Namen ein (eine Zeile pro Name).
+# .klarnamen steht in der .gitignore und wird nie committet.
+# Das Prüfskript meldet jede Fundstelle dieser Namen im Repository.
+# Beispiel:
+# Vorname
+# Nachname

@@ -1,0 +1,27 @@
+# Gebaute Dateien
+ausgabe/*
+!ausgabe/.gitkeep
+
+# Datenschutz: keine Scans oder Fotos von Heften und Arbeiten
+scans/
+fotos/
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.heif
+*.webp
+*.gif
+*.tif
+*.tiff
+*.bmp
+*.pdf
+
+# Lokale Liste der Klarnamen für die Prüfung (nie committen)
+.klarnamen
+
+# Temporäre Dateien
+__pycache__/
+.~lock.*
+~$*
+.DS_Store
